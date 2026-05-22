@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>هور اسپور | Academy</title>
+
+<style>
+body{
+  margin:0;
+  font-family:sans-serif;
+  background: radial-gradient(circle at top,#1a1a1a,#000);
+  color:white;
+  overflow-x:hidden;
+}
+
+nav{
+  position:fixed;
+  top:0;
+  width:100%;
+  display:flex;
+  justify-content:space-between;
+  padding:15px 25px;
+  background:rgba(0,0,0,0.6);
+  backdrop-filter: blur(12px);
+  z-index:1000;
+  border-bottom:1px solid rgba(255,255,255,0.1);
+}
+
+nav span{
+  color:yellow;
+  font-weight:bold;
+}
+
+nav a{
+  color:white;
+  margin:0 10px;
+  text-decoration:none;
+  font-size:14px;
+}
+nav a:hover{color:yellow}
+
+.hero{
+  height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+}
+
+.hero h1{
+  font-size:45px;
+  color:yellow;
+  animation: fade 1.5s ease;
+}
+
+.hero p{opacity:0.7}
+
+@keyframes fade{
+  from{opacity:0; transform:translateY(30px)}
+  to{opacity:1; transform:translateY(0)}
+}
+
+.btn{
+  margin-top:20px;
+  padding:12px 30px;
+  background:yellow;
+  border:none;
+  font-weight:bold;
+  border-radius:12px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.btn:hover{
+  transform:scale(1.05);
+  background:white;
+}
+
+section{
+  max-width:900px;
+  margin:auto;
+  padding:90px 20px;
+}
+
+h2{
+  color:yellow;
+}
+
+.card{
+  background:rgba(255,255,255,0.05);
+  padding:20px;
+  margin-top:15px;
+  border-radius:15px;
+  border:1px solid rgba(255,255,255,0.1);
+  backdrop-filter: blur(10px);
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-5px);
+  border-color:yellow;
+}
+
+input{
+  width:100%;
+  padding:12px;
+  margin-top:10px;
+  border:none;
+  border-radius:10px;
+}
+
+footer{
+  text-align:center;
+  padding:30px;
+  opacity:0.5;
+  border-top:1px solid rgba(255,255,255,0.1);
+}
+</style>
+
+</head>
+
+<body>
+
+<nav>
+  <span>هور اسپور ⚽</span>
+  <div>
+    <a href="#home">خانه</a>
+    <a href="#about">درباره</a>
+    <a href="#register">ثبت‌نام</a>
+    <a href="/admin">مدیریت</a>
+  </div>
+</nav>
+
+<div class="hero" id="home">
+  <h1>Hoorspor Academy</h1>
+  <p>Football starts here ⚽</p>
+  <a href="#register">
+    <button class="btn">شروع ثبت‌نام</button>
+  </a>
+</div>
+
+<section id="about">
+  <h2>درباره ما</h2>
+
+  <div class="card">
+    آکادمی فوتبال هور اسپور محیطی حرفه‌ای برای رشد استعدادهای فوتبالی است.
+  </div>
+
+  <div class="card">
+    هدف ما ساخت بازیکنان حرفه‌ای برای لیگ‌های داخلی و بین‌المللی است.
+  </div>
+
+  <div class="card">
+    تمرینات تخصصی تکنیکی، تاکتیکی و ذهنی زیر نظر مربیان باتجربه.
+  </div>
+</section>
+
+<section id="register">
+  <h2>ثبت‌نام</h2>
+
+  <div class="card">
+    <form method="POST" action="/register">
+      <input name="name" placeholder="نام و نام خانوادگی" required>
+      <input name="fatherName" placeholder="نام پدر" required>
+      <input name="nationalId" placeholder="کد ملی" required>
+      <input name="age" placeholder="سن" required>
+      <input name="phone" placeholder="شماره تماس" required>
+      <input name="position" placeholder="پست بازی" required>
+
+      <button class="btn" type="submit">ثبت‌نام</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  © Hoorspor Academy 2026
+</footer>
+
+</body>
+</html>
